@@ -24,7 +24,7 @@
   "hero": {
     "greeting": "Привет, я",
     "name": "AndroidBeet",
-    "subtitle": "Разработчик плагинов для Minecraft",
+    "subtitle": "Разработчик плагинов для Minecraft.",
     "typing": true,
     "avatarShape": "pill",
     "chips": [
