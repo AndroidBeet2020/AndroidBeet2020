@@ -1,5 +1,5 @@
 {
- "key": "bb52dcfc",
+ "key": "7679137b",
  "stars": 1,
  "contributions": 302,
  "repos": 3,
@@ -113,14 +113,18 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 8
  },
  "pins": [],
