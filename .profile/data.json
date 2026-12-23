@@ -1,5 +1,5 @@
 {
- "key": "31beacee",
+ "key": "392c5def",
  "stars": 1,
  "contributions": 1207,
  "repos": 3,
@@ -103,9 +103,13 @@
    {
     "c": 18,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
