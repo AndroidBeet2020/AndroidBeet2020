@@ -1,14 +1,10 @@
 {
- "key": "ead4166",
+ "key": "af807c4d",
  "stars": 0,
  "contributions": 1413,
  "repos": 2,
  "followers": 0,
  "languages": [
-  [
-   "Python",
-   253296
-  ],
   [
    "GLSL",
    87265
@@ -139,7 +135,7 @@
    "text": "1111",
    "fork": false,
    "stars": 0,
-   "language": "Python",
+   "language": "GLSL",
    "topics": []
   },
   {
